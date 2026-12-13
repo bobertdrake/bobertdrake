@@ -276,7 +276,7 @@ def origin(theme):
 @keyframes row{from{opacity:0}to{opacity:1}}
 """
     body = [grid(48, 52, FALCON, 11, "brand", reveal=0.06)]
-    x, y = 392, 96
+    x, y = 392, 124
     body += [
         t(x, y, "FALCONRYLAB", "ink b", 24),
         t(x, y + 28, "field app and library for falconers", "dim", 14),
@@ -292,25 +292,14 @@ def origin(theme):
     for i, (k, v) in enumerate(rows):
         body.append(t(x, y + 84 + i * 30, k, "dim", 14))
         body.append(t(x + 92, y + 84 + i * 30, v, "ink", 14))
-    y2 = y + 84 + len(rows) * 30
-    body += [
-        f'<path class="rule" d="M{x} {y2 - 6}H{W - 34}"/>',
-        t(x, y2 + 26, "next", "dim", 14),
-        t(x + 92, y2 + 26, "DeDe " + FACE["plain"], "accent b", 14),
-    ]
     return frame(theme, 400, "FalconryLab's falcon mark drawn in ASCII, beside a summary of "
                  "FalconryLab: a field app and library for falconers, built by one person.",
                  "\n".join(body), css)
 
 
 def footer(theme):
-    body = [
-        t(W / 2, 62, FACE["clear"], "ink", 40, "middle"),
-        t(W / 2, 100, "The birds don't wait. Neither does the code.", "dim", 14, "middle"),
-        f'<rect x="{W / 2 + 180}" y="88" width="8" height="14" class="dim cursor"/>',
-    ]
-    return frame(theme, 124, "A saluting face. The birds don't wait. Neither does the code.",
-                 "\n".join(body))
+    body = [t(W / 2, 64, FACE["clear"], "ink", 40, "middle")]
+    return frame(theme, 100, "A saluting sunglasses face.", "\n".join(body))
 
 
 def main():

@@ -42,15 +42,9 @@ I built all of it: the app, the server, the sign-in, the team roles, and the pro
 
 Building every layer of one thing showed me how applications are put together and where they break. The security tools came out of that.
 
-## Loadout
-
-- **Tools:** Kali, Wireshark, Burp Suite, bettercap, Nmap, Wazuh
-- **Languages:** Python, Swift, TypeScript
-- **Now:** Security+, Hack The Box
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="The birds don't wait. Neither does the code.">
+  <img src="assets/footer-light.svg" width="100%" alt="A saluting sunglasses face.">
 </picture>
 
 <p align="center"><a href="https://robdrake.dev">robdrake.dev</a></p>

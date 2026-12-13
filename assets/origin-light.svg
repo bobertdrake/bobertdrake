@@ -43,21 +43,18 @@ text{font-family:"DejaVu Sans Mono","Noto Sans Mono",Menlo,Consolas,"Liberation 
 <g class="row" style="animation-delay:1.32s"><text x="120.6" y="342.4" class="brand" font-size="11">'</text><text x="213.0 219.6 226.2 232.8 239.4 246.0" y="342.4" class="brand" font-size="11">9M*M@_</text><text x="265.8 272.4" y="342.4" class="brand" font-size="11">*L</text><text x="292.2" y="342.4" class="brand" font-size="11">*</text></g>
 <g class="row" style="animation-delay:1.38s"><text x="232.8 239.4 246.0 252.6 259.2 265.8 272.4" y="355.6" class="brand" font-size="11">w@W@@Wp</text></g>
 <g class="row" style="animation-delay:1.44s"><text x="232.8" y="368.8" class="brand" font-size="11">*</text><text x="259.2" y="368.8" class="brand" font-size="11">N</text></g>
-<text x="392" y="96" class="ink b" font-size="24" text-anchor="start">FALCONRYLAB</text>
-<text x="392" y="124" class="dim" font-size="14" text-anchor="start">field app and library for falconers</text>
-<path class="rule" d="M392 146H806"/>
-<text x="392" y="180" class="dim" font-size="14" text-anchor="start">tracks</text>
-<text x="484" y="180" class="ink" font-size="14" text-anchor="start">weight, feeding, training, hunts</text>
-<text x="392" y="210" class="dim" font-size="14" text-anchor="start">app</text>
-<text x="484" y="210" class="ink" font-size="14" text-anchor="start">SwiftUI, SwiftData, offline first</text>
-<text x="392" y="240" class="dim" font-size="14" text-anchor="start">server</text>
-<text x="484" y="240" class="ink" font-size="14" text-anchor="start">Vapor, PostgreSQL, Redis, AWS</text>
-<text x="392" y="270" class="dim" font-size="14" text-anchor="start">library</text>
-<text x="484" y="270" class="ink" font-size="14" text-anchor="start">100+ free articles</text>
-<text x="392" y="300" class="dim" font-size="14" text-anchor="start">team</text>
-<text x="484" y="300" class="ink" font-size="14" text-anchor="start">one person</text>
-<path class="rule" d="M392 324H806"/>
-<text x="392" y="356" class="dim" font-size="14" text-anchor="start">next</text>
-<text x="484" y="356" class="accent b" font-size="14" text-anchor="start">DeDe (⌐■_■)</text>
+<text x="392" y="124" class="ink b" font-size="24" text-anchor="start">FALCONRYLAB</text>
+<text x="392" y="152" class="dim" font-size="14" text-anchor="start">field app and library for falconers</text>
+<path class="rule" d="M392 174H806"/>
+<text x="392" y="208" class="dim" font-size="14" text-anchor="start">tracks</text>
+<text x="484" y="208" class="ink" font-size="14" text-anchor="start">weight, feeding, training, hunts</text>
+<text x="392" y="238" class="dim" font-size="14" text-anchor="start">app</text>
+<text x="484" y="238" class="ink" font-size="14" text-anchor="start">SwiftUI, SwiftData, offline first</text>
+<text x="392" y="268" class="dim" font-size="14" text-anchor="start">server</text>
+<text x="484" y="268" class="ink" font-size="14" text-anchor="start">Vapor, PostgreSQL, Redis, AWS</text>
+<text x="392" y="298" class="dim" font-size="14" text-anchor="start">library</text>
+<text x="484" y="298" class="ink" font-size="14" text-anchor="start">100+ free articles</text>
+<text x="392" y="328" class="dim" font-size="14" text-anchor="start">team</text>
+<text x="484" y="328" class="ink" font-size="14" text-anchor="start">one person</text>
 <rect x="10" y="10" width="820" height="380" rx="10" fill="url(#scan)" pointer-events="none"/>
 </svg>
