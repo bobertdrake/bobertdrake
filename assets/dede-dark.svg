@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 362" width="840" height="362" role="img">
+<title>DeDe keeps three things apart: what is attacked, what is known about the attacker, and where the attacker is.</title>
+<style>
+text{font-family:"DejaVu Sans Mono","Noto Sans Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+.ink{fill:#7dffb3}.dim{fill:#4c8468}.faint{fill:#2a4a3a}
+.brand{fill:#7dffb3}.accent{fill:#ffb454}.alert{fill:#ff5c57}
+.b{font-weight:700}
+.rule{stroke:#1f3329;stroke-width:1.5;fill:none}
+.box{stroke:#4c8468;stroke-width:1.5;fill:none}
+.cursor{animation:cur 1.1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+
+.step{opacity:.32;animation:step 12s linear infinite}
+@keyframes step{0%{opacity:.32}1%{opacity:1}24%{opacity:1}25%{opacity:.32}100%{opacity:.32}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{transform:scale(.3);opacity:1}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.step{opacity:1}.ping{opacity:.5}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.18"/></pattern></defs>
+<rect width="840" height="362" rx="18" fill="#070a08"/>
+<rect x="10" y="10" width="820" height="342" rx="10" fill="#0d1410" stroke="#1f3329" stroke-width="1.5"/>
+<text x="34" y="42" class="ink b" font-size="16" text-anchor="start">(⌐■_■) DeDe: Deauth Detector</text>
+<path class="rule" d="M26 56H814"/>
+<rect class="box" x="30" y="74" width="248" height="150" rx="4"/>
+<text x="44" y="100" class="accent b" font-size="14" text-anchor="start">WHAT IS ATTACKED</text>
+<text x="264" y="100" class="dim" font-size="12" text-anchor="end">targets</text>
+<path class="rule" d="M40 112H268"/>
+<text x="44" y="140" class="dim" font-size="13" text-anchor="start">network</text>
+<text x="122" y="140" class="ink" font-size="13" text-anchor="start">your access point</text>
+<text x="44" y="168" class="dim" font-size="13" text-anchor="start">devices</text>
+<text x="122" y="168" class="ink" font-size="13" text-anchor="start">the ones kicked off</text>
+<text x="44" y="196" class="dim" font-size="13" text-anchor="start">addresses</text>
+<text x="122" y="196" class="ink" font-size="13" text-anchor="start">forged</text>
+<rect class="box" x="296" y="74" width="248" height="150" rx="4"/>
+<text x="310" y="100" class="accent b" font-size="14" text-anchor="start">WHAT IS KNOWN</text>
+<text x="530" y="100" class="dim" font-size="12" text-anchor="end">the attacker</text>
+<path class="rule" d="M306 112H534"/>
+<text x="310" y="140" class="dim" font-size="13" text-anchor="start">signal</text>
+<text x="388" y="140" class="ink" font-size="13" text-anchor="start">louder than the AP</text>
+<text x="310" y="168" class="dim" font-size="13" text-anchor="start">shape</text>
+<text x="388" y="168" class="ink" font-size="13" text-anchor="start">how its frames look</text>
+<text x="310" y="196" class="dim" font-size="13" text-anchor="start">name</text>
+<text x="388" y="196" class="ink" font-size="13" text-anchor="start">if it announces one</text>
+<rect class="box" x="562" y="74" width="248" height="150" rx="4"/>
+<text x="576" y="100" class="accent b" font-size="14" text-anchor="start">WHERE IT IS</text>
+<text x="796" y="100" class="dim" font-size="12" text-anchor="end">3+ sensors</text>
+<path class="rule" d="M572 112H800"/>
+<rect x="596" y="138" width="8" height="8" class="ink"/>
+<text x="609" y="147" class="dim" font-size="12" text-anchor="start">s1</text>
+<rect x="766" y="152" width="8" height="8" class="ink"/>
+<text x="779" y="161" class="dim" font-size="12" text-anchor="start">s2</text>
+<rect x="658" y="204" width="8" height="8" class="ink"/>
+<text x="671" y="213" class="dim" font-size="12" text-anchor="start">s3</text>
+<circle class="ping" cx="694" cy="166" r="20" fill="none" stroke="#ff5c57" stroke-width="2"/>
+<text x="694" y="172" class="alert b" font-size="18" text-anchor="middle">✕</text>
+<text x="710" y="190" class="alert" font-size="12" text-anchor="start">estimate</text>
+<path class="rule" d="M26 246H814"/>
+<g class="step" style="animation-delay:0s"><text x="127.5" y="304" class="ink" font-size="30" text-anchor="middle">(⌐■‿■)</text><text x="127.5" y="334" class="ink" font-size="13" text-anchor="middle">watching</text></g>
+<text x="225" y="300" class="dim" font-size="20" text-anchor="middle">→</text>
+<g class="step" style="animation-delay:3s"><text x="322.5" y="304" class="accent" font-size="30" text-anchor="middle">(⌐ಠ_ಠ)</text><text x="322.5" y="334" class="accent" font-size="13" text-anchor="middle">suspicious</text></g>
+<text x="420" y="300" class="dim" font-size="20" text-anchor="middle">→</text>
+<g class="step" style="animation-delay:6s"><text x="517.5" y="304" class="alert" font-size="30" text-anchor="middle">(⌐■益■)</text><text x="517.5" y="334" class="alert" font-size="13" text-anchor="middle">attack</text></g>
+<text x="615" y="300" class="dim" font-size="20" text-anchor="middle">→</text>
+<g class="step" style="animation-delay:9s"><text x="712.5" y="304" class="ink" font-size="30" text-anchor="middle">(⌐■_■)✎</text><text x="712.5" y="334" class="ink" font-size="13" text-anchor="middle">report written</text></g>
+<rect x="10" y="10" width="820" height="342" rx="10" fill="url(#scan)" pointer-events="none"/>
+</svg>

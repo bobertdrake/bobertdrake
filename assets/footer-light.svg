@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 124" width="840" height="124" role="img">
+<title>A saluting face. The birds don't wait. Neither does the code.</title>
+<style>
+text{font-family:"DejaVu Sans Mono","Noto Sans Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
+.ink{fill:#1d1d1b}.dim{fill:#6f6c61}.faint{fill:#aeaa9c}
+.brand{fill:#2c6e49}.accent{fill:#8a4f00}.alert{fill:#b3261e}
+.b{font-weight:700}
+.rule{stroke:#bdb8a8;stroke-width:1.5;fill:none}
+.box{stroke:#6f6c61;stroke-width:1.5;fill:none}
+.cursor{animation:cur 1.1s steps(1) infinite}
+@keyframes cur{50%{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.035"/></pattern></defs>
+<rect width="840" height="124" rx="18" fill="#d9d5c7"/>
+<rect x="10" y="10" width="820" height="104" rx="10" fill="#f1eee4" stroke="#bdb8a8" stroke-width="1.5"/>
+<text x="420" y="62" class="ink" font-size="40" text-anchor="middle">(⌐■‿■)ゞ</text>
+<text x="420" y="100" class="dim" font-size="14" text-anchor="middle">The birds don't wait. Neither does the code.</text>
+<rect x="600.0" y="88" width="8" height="14" class="dim cursor"/>
+<rect x="10" y="10" width="820" height="104" rx="10" fill="url(#scan)" pointer-events="none"/>
+</svg>

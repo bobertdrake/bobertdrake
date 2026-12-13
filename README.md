@@ -1,55 +1,56 @@
-# Robert Drake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Robert Drake">
+</picture>
 
-Falconer and iOS engineer, based in the States. I build tools for a craft most people don't know exists.
+## (⌐■_■) DeDe: Deauth Detector
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dede-dark.svg">
+  <img src="assets/dede-light.svg" width="100%" alt="DeDe reports what is attacked, what is known about the attacker, and where the attacker is.">
+</picture>
 
-## FalconryLab
+A Wi-Fi deauth attack detector for Linux.
 
-**A field companion built by falconers, for falconers.**
+The addresses in a deauth frame are forged, so DeDe lists them as targets. It describes the attacker by signal strength, frame shape, and its name if it broadcasts one. Pwnagotchis do. `(⌐■_■)☞ (◕‿‿◕)`
 
-FalconryLab is a native iOS app built for the people who wake up before dawn, drive into open country, and fly birds of prey — then need to actually track what happened out there.
+- Tells attacks apart from a network's normal disconnects
+- Tracks one attacker roaming across several networks
+- Writes an HTML report per attack
+- Locates the attacker on a map with three or more sensors
 
-**What it does:**
+```bash
+git clone https://github.com/bobertdrake/DeDe.git
+cd DeDe && pip install ".[tray]"
+dede --iface wlan0 --name office
+```
 
-- **Weight tracking** with burn rate calculations — because grams matter when your bird's performance depends on precise conditioning
-- **Two proprietary feeding calculators** — tailored to the metabolic realities of raptors in work
-- **Training session logger** across 8 session types — from creance work to free flights
-- **GPS hunt journal** with waypoints — mark where the hawk caught, where she waited on, where the quarry flushed
-- **Automatic weather capture** — wind, temperature, and pressure logged with every session
+v0.2.0, MIT. Not yet tested against live attacks.
 
-**Built for the field.** Offline-first architecture, because cell service doesn't exist where falconers hunt. Everything syncs when you're back in range.
+**[github.com/bobertdrake/DeDe](https://github.com/bobertdrake/DeDe)**
 
-**Built with** SwiftUI, SwiftData, Vapor, PostgreSQL, Redis, and AWS — a full native stack from the interface to the infrastructure.
+## Origin story: FalconryLab
 
-Currently in beta.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/origin-dark.svg">
+  <img src="assets/origin-light.svg" width="100%" alt="The FalconryLab falcon in ASCII, beside a summary: a field app and library for falconers, built by one person.">
+</picture>
 
-&rarr; [falconrylab.com](https://falconrylab.com)
+I'm a falconer. [FalconryLab](https://falconrylab.com) is an iPhone app for people who fly birds of prey. It tracks a bird's weight, feeding, training sessions and hunts, and it works without signal, because there usually isn't any where we fly. Alongside it is a [library of 100+ free articles](https://falconrylab.com/learn) on the craft.
 
----
+I built all of it: the app, the server, the sign-in, the team roles, and the production systems it runs on. Before that I was the IT and network admin for small logistics companies.
 
-## falconrylab.com/learn
+Building every layer of one thing showed me how applications are put together and where they break. The security tools came out of that.
 
-**100+ free articles** on the art and practice of falconry.
+## Loadout
 
-Written by practicing falconers, reviewed by mentors — covering species profiles, training techniques, licensing guides, and equipment. If you're curious about falconry or deep in the craft, this is the library we wished existed.
+- **Tools:** Kali, Wireshark, Burp Suite, bettercap, Nmap, Wazuh
+- **Languages:** Python, Swift, TypeScript
+- **Now:** Security+, Hack The Box
 
-&rarr; [falconrylab.com/learn](https://falconrylab.com/learn)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="The birds don't wait. Neither does the code.">
+</picture>
 
----
-
-## robdrake.dev
-
-My personal site — retro web aesthetic, built by hand. A quieter corner of the internet.
-
-&rarr; [robdrake.dev](https://robdrake.dev)
-
----
-
-## Open to Collaborations
-
-I'm interested in working with people building for niche communities, outdoor and wildlife tech, or anything where software serves a craft. If you're building something that matters to a small group of people who care deeply — let's talk.
-
----
-
-*The birds don't wait. Neither does the code.*
+<p align="center"><a href="https://robdrake.dev">robdrake.dev</a></p>
