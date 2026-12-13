@@ -298,8 +298,11 @@ def origin(theme):
 
 
 def footer(theme):
-    body = [t(W / 2, 64, FACE["clear"], "ink", 40, "middle")]
-    return frame(theme, 100, "A saluting sunglasses face.", "\n".join(body))
+    body = [
+        t(W / 2, 62, FACE["clear"], "ink", 40, "middle"),
+        t(W / 2, 100, "robdrake.dev", "dim", 15, "middle"),
+    ]
+    return frame(theme, 124, "robdrake.dev", "\n".join(body))
 
 
 def main():

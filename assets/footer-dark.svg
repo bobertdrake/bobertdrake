@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 100" width="840" height="100" role="img">
-<title>A saluting sunglasses face.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 124" width="840" height="124" role="img">
+<title>robdrake.dev</title>
 <style>
 text{font-family:"DejaVu Sans Mono","Noto Sans Mono",Menlo,Consolas,"Liberation Mono",monospace;white-space:pre}
 .ink{fill:#7dffb3}.dim{fill:#4c8468}.faint{fill:#2a4a3a}
@@ -13,8 +13,9 @@ text{font-family:"DejaVu Sans Mono","Noto Sans Mono",Menlo,Consolas,"Liberation 
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.18"/></pattern></defs>
-<rect width="840" height="100" rx="18" fill="#070a08"/>
-<rect x="10" y="10" width="820" height="80" rx="10" fill="#0d1410" stroke="#1f3329" stroke-width="1.5"/>
-<text x="420" y="64" class="ink" font-size="40" text-anchor="middle">(⌐■‿■)ゞ</text>
-<rect x="10" y="10" width="820" height="80" rx="10" fill="url(#scan)" pointer-events="none"/>
+<rect width="840" height="124" rx="18" fill="#070a08"/>
+<rect x="10" y="10" width="820" height="104" rx="10" fill="#0d1410" stroke="#1f3329" stroke-width="1.5"/>
+<text x="420" y="62" class="ink" font-size="40" text-anchor="middle">(⌐■‿■)ゞ</text>
+<text x="420" y="100" class="dim" font-size="15" text-anchor="middle">robdrake.dev</text>
+<rect x="10" y="10" width="820" height="104" rx="10" fill="url(#scan)" pointer-events="none"/>
 </svg>
